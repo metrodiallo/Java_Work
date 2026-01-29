@@ -1,0 +1,20 @@
+# Large JavaFX SDK / libraries
+forJavafx/
+
+# IDE metadata (Eclipse, IntelliJ, VS Code)
+.metadata/
+.idea/
+.vscode/
+*.iml
+
+# Java compiled files
+*.class
+
+# Build/output folders
+bin/
+out/
+build/
+
+# macOS junk
+.DS_Store
+
